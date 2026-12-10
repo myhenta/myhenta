@@ -236,7 +236,7 @@
 
         .albums-grid {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
+            grid-template-columns: repeat(5, 1fr);
             gap: 0.85rem;
             max-width: 860px;
             margin: 0 auto;
@@ -772,13 +772,13 @@
                 <div class="album-card" data-album="1" onclick="openAlbum(1)">
                     <div class="album-info">
                         <span class="album-name">Anime Photo</span>
-                        <span class="album-count" data-count="189">189 фото</span>
+                        <span class="album-count" data-count="196">196 фото</span>
                     </div>
                 </div>
                 <div class="album-card" data-album="2" onclick="openAlbum(2)">
                     <div class="album-info">
                         <span class="album-name">Cute Asian Photo</span>
-                        <span class="album-count" data-count="18">18 фото</span>
+                        <span class="album-count" data-count="20">20 фото</span>
                     </div>
                 </div>
                 <div class="album-card" data-album="3" onclick="openAlbum(3)">
@@ -789,8 +789,14 @@
                 </div>
                 <div class="album-card" data-album="4" onclick="openAlbum(4)">
                     <div class="album-info">
-                        <span class="album-name">18+ фото</span>
-                        <span class="album-count" data-count="63">63 фото</span>
+                        <span class="album-name">18+ Anime Photos</span>
+                        <span class="album-count" data-count="84">84 фото</span>
+                    </div>
+                </div>
+                <div class="album-card" data-album="5" onclick="openAlbum(5)">
+                    <div class="album-info">
+                        <span class="album-name">18+ Asian Girls</span>
+                        <span class="album-count" data-count="6">6 фото</span>
                     </div>
                 </div>
             </div>
@@ -831,10 +837,18 @@
 
         <div class="album-view" id="album-view-4">
             <div class="album-view-header">
-                <h3 class="album-view-title">18+ фото</h3>
+                <h3 class="album-view-title">18+ Anime Photos</h3>
                 <button class="back-btn" onclick="closeAlbum()"><span data-i18n="back">← Назад</span></button>
             </div>
             <section class="gallery" id="gallery-album-4"></section>
+        </div>
+
+        <div class="album-view" id="album-view-5">
+            <div class="album-view-header">
+                <h3 class="album-view-title">18+ Asian Girls</h3>
+                <button class="back-btn" onclick="closeAlbum()"><span data-i18n="back">← Назад</span></button>
+            </div>
+            <section class="gallery" id="gallery-album-5"></section>
         </div>
 
         <section class="gallery-section" id="all-photos">
@@ -865,6 +879,15 @@
         // New photos first, then anime
         const images = [
             // All photos from albums, newest first
+            'images/asian-summer-vacation-stripes.jpg',
+            'images/asian-blue-bandeau-pool.jpg',
+            'images/anime-new-132.jpg',
+            'images/anime-new-133.jpg',
+            'images/anime-new-134.jpg',
+            'images/anime-new-135.jpg',
+            'images/anime-new-136.jpg',
+            'images/anime-new-137.jpg',
+            'images/anime-new-138.jpg',
             'images/anime-new-045.jpg',
             'images/anime-new-046.jpg',
             'images/anime-new-047.jpg',
@@ -1075,6 +1098,13 @@
         ];
 
         const album1Images = [
+            'images/anime-new-132.jpg',
+            'images/anime-new-133.jpg',
+            'images/anime-new-134.jpg',
+            'images/anime-new-135.jpg',
+            'images/anime-new-136.jpg',
+            'images/anime-new-137.jpg',
+            'images/anime-new-138.jpg',
             'images/anime-new-045.jpg',
             'images/anime-new-046.jpg',
             'images/anime-new-047.jpg',
@@ -1266,6 +1296,8 @@
             'images/Oshiri-Anime-Ero-Anime-Adult-Pantsu-7132301.jpg',
         ];
         const album2Images = [
+            'images/asian-summer-vacation-stripes.jpg',
+            'images/asian-blue-bandeau-pool.jpg',
             'images/real-girl-blonde-gray.jpg',
             'images/real-girl-pink-blackdress.jpg',
             'images/real-girl-beach-sunset.jpg',
@@ -1291,6 +1323,27 @@
         ];
 
         const album4Images = [
+            'images/anime-new-139.jpg',
+            'images/anime-new-140.jpg',
+            'images/anime-new-141.jpg',
+            'images/anime-new-142.jpg',
+            'images/anime-new-143.jpg',
+            'images/anime-new-144.jpg',
+            'images/anime-new-145.jpg',
+            'images/anime-new-146.jpg',
+            'images/anime-new-147.jpg',
+            'images/anime-new-148.jpg',
+            'images/anime-new-149.jpg',
+            'images/anime-new-150.jpg',
+            'images/anime-new-151.jpg',
+            'images/anime-new-152.jpg',
+            'images/anime-new-153.jpg',
+            'images/anime-new-154.jpg',
+            'images/anime-new-155.jpg',
+            'images/anime-new-156.jpg',
+            'images/anime-new-157.jpg',
+            'images/anime-new-158.jpg',
+            'images/anime-new-159.jpg',
             'images/anime-new-066.jpg',
             'images/anime-new-067.jpg',
             'images/anime-new-068.jpg',
@@ -1354,6 +1407,14 @@
             'images/NG-Anime-Artist-artist-Oppai-5799765.jpeg',
             'images/Oppai-Anime-Ero-Anime-Anime-Ero-Swim-5898034.jpg',
             'images/Shimamura-Uzuki-Idolmaster-Anime-NG-4205948.jpeg',
+        ];
+        const album5Images = [
+            'images/asian18-001.jpg',
+            'images/asian18-002.jpg',
+            'images/asian18-003.jpg',
+            'images/asian18-004.jpg',
+            'images/asian18-005.jpg',
+            'images/asian18-006.jpg'
         ];
 
         let currentIndex = 0;
@@ -1461,11 +1522,13 @@
             document.getElementById('album-view-2').classList.remove('active');
             document.getElementById('album-view-3').classList.remove('active');
             document.getElementById('album-view-4').classList.remove('active');
+            document.getElementById('album-view-5').classList.remove('active');
             document.getElementById('album-view-' + num).classList.add('active');
             if (num === 1) buildGallery('gallery-album-1', album1Images);
             else if (num === 2) buildGallery('gallery-album-2', album2Images);
             else if (num === 3) buildGallery('gallery-album-3', album3Images);
             else if (num === 4) buildGallery('gallery-album-4', album4Images);
+            else if (num === 5) buildGallery('gallery-album-5', album5Images);
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
@@ -1474,6 +1537,7 @@
             document.getElementById('album-view-2').classList.remove('active');
             document.getElementById('album-view-3').classList.remove('active');
             document.getElementById('album-view-4').classList.remove('active');
+            document.getElementById('album-view-5').classList.remove('active');
             document.getElementById('albums').style.display = 'block';
             document.getElementById('all-photos').style.display = 'block';
             window.scrollTo({ top: 0, behavior: 'smooth' });
